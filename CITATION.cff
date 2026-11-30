@@ -51,8 +51,9 @@ references:
   - type: article
     title: "Dense core vesicles map neuropeptide signaling across the fly brain-and-cord"
     journal: bioRxiv
+    doi: 10.1101/2026.11.30.770294
     year: 2026
-    notes: "Preprint; DOI to be added when public"
+    notes: "Preprint"
     authors:
       - family-names: Azatian
         given-names: Yervand
