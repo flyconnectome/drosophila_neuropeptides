@@ -259,7 +259,7 @@ The `zandawala_2024/neuropeptide_meta.csv` file contains detailed meta informati
 
 Soma DCV density in BANC for every cell type with protein-level evidence in this repository, against the DCV-rich
 threshold (dashed); C3 and Dm2, at right, are known negatives. Figure 1l of "Dense core vesicles map neuropeptide
-signaling across the fly brain-and-cord", Azatian, Delgado et al., bioRxiv (2026), [doi:10.1101/2026.11.30.770294](https://doi.org/10.1101/2026.11.30.770294).
+signaling across the fly brain-and-cord", Azatian, Delgado et al., bioRxiv (2026), [doi:10.64898/2026.11.30.770294](https://doi.org/10.64898/2026.11.30.770294).
 
 ## Acknowledgements
 
