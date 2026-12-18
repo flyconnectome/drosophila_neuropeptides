@@ -1,21 +1,21 @@
 species,region,hemilineage,cell_type,neuropeptide_verified_evidence,neuropeptide_verified,neuropeptide_verified_source,neuropeptide_verified_confidence
-adult_drosophila_melanogaster,midbrain,,vDeltaC,EASI-FSH,"sNPF, Dh31",Janelia,3
-adult_drosophila_melanogaster,midbrain,,vDeltaD,EASI-FSH,sNPF,Janelia,3
-adult_drosophila_melanogaster,midbrain,,vDeltaM,EASI-FSH,Mip,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB1B,EASI-FSH,Nplp1,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB2C,EASI-FSH,Nplp1,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB2F_a,EASI-FSH,Dh31,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB4D,EASI-FSH,Nplp1,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB4E,EASI-FSH,"Dh31, Nplp1",Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB4J,EASI-FSH,Nplp1,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB5N,EASI-FSH,"FMRFa, Proc",Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB5R,EASI-FSH,"Dh44, Ms",Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB5T,EASI-FSH,neuropeptides-negative,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB5J,EASI-FSH,neuropeptides-negative,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB7H,EASI-FSH,"Nplp1, Proc",Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB8F_a,EASI-FSH,Nplp1,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB8F_a,EASI-FSH,Nplp1,Janelia,3
-adult_drosophila_melanogaster,midbrain,,FB8F,EASI-FSH,Nplp1,Janelia,3
+adult_drosophila_melanogaster,midbrain,,vDeltaC,EASI-FISH,"sNPF, Dh31",Janelia,3
+adult_drosophila_melanogaster,midbrain,,vDeltaD,EASI-FISH,sNPF,Janelia,3
+adult_drosophila_melanogaster,midbrain,,vDeltaM,EASI-FISH,Mip,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB1B,EASI-FISH,Nplp1,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB2C,EASI-FISH,Nplp1,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB2F_a,EASI-FISH,Dh31,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB4D,EASI-FISH,Nplp1,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB4E,EASI-FISH,"Dh31, Nplp1",Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB4J,EASI-FISH,Nplp1,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB5N,EASI-FISH,"FMRFa, Proc",Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB5R,EASI-FISH,"Dh44, Ms",Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB5T,EASI-FISH,neuropeptides-negative,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB5J,EASI-FISH,neuropeptides-negative,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB7H,EASI-FISH,"Nplp1, Proc",Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB8F_a,EASI-FISH,Nplp1,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB8F_a,EASI-FISH,Nplp1,Janelia,3
+adult_drosophila_melanogaster,midbrain,,FB8F,EASI-FISH,Nplp1,Janelia,3
 adult_drosophila_melanogaster,ventral_nerve_cord,,MNad13,immuno,"Lk, Dh44",Maggio et al. 2023,3
 adult_drosophila_melanogaster,ventral_nerve_cord,,MNad38,immuno,"Lk, Dh44",Maggio et al. 2023,3
 adult_drosophila_melanogaster,ventral_nerve_cord,,MNad27,immuno,"Lk, Dh44",Maggio et al. 2023,3
@@ -60,12 +60,12 @@ adult_drosophila_melanogaster,optic_lobe,,C3,scRNA-seq,neuropeptides-negative,"O
 adult_drosophila_melanogaster,optic_lobe,,Dm2,scRNA-seq,neuropeptides-negative,"Kurmangaliyev et al., 2020",3
 adult_drosophila_melanogaster,optic_lobe,,LMTe01,immuno,Dh44,"Reinhard et al., 2024",3
 adult_drosophila_melanogaster,ventral_nerve_cord,,AN27X004,HCR-FISH,Dh44,"Bennett et al., 2026",3
-adult_drosophila_melanogaster,central_brain,putative_primary,ISN,transgenics,cnma,Zandawala Lab,3
-adult_drosophila_melanogaster,central_brain,,DNp32,transgenics,ccap,Zandawala Lab,3
-adult_drosophila_melanogaster,optic_lobes,,Sm15,transgenics,ccha1,Zandawala Lab,3
-adult_drosophila_melanogaster,ventral_nerve_cord,,SNpp54,transgenics,capa,Zandawala Lab,3
-adult_drosophila_melanogaster,ventral_nerve_cord,27X,AN27X013,transgenics,itp,Zandawala Lab,3
-adult_drosophila_melanogaster,ventral_nerve_cord,,MNad07,immuno,lk,Zandawala Lab,4
+adult_drosophila_melanogaster,central_brain,putative_primary,ISN,transgenics,cnma,Zandawala lab,3
+adult_drosophila_melanogaster,central_brain,,DNp32,transgenics,ccap,Zandawala lab,3
+adult_drosophila_melanogaster,optic_lobes,,Sm15,transgenics,ccha1,Zandawala lab,3
+adult_drosophila_melanogaster,ventral_nerve_cord,,SNpp54,transgenics,capa,Zandawala lab,3
+adult_drosophila_melanogaster,ventral_nerve_cord,27X,AN27X013,transgenics,itp,Zandawala lab,3
+adult_drosophila_melanogaster,ventral_nerve_cord,,MNad07,immuno,lk,Zandawala lab,4
 adult_drosophila_melanogaster,central_brain,,AstA1,immuno,asta,"Hergarden et al., 2012",4
 adult_drosophila_melanogaster,central_brain,,DNp27,transgenics,Trissin,"Deng et al., 2019",3
 adult_drosophila_melanogaster,central_brain,,LNd_a,immuno,npf,"Johard et al., 2009",4

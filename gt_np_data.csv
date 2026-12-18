@@ -3,7 +3,7 @@ adult_drosophila_melanogaster,central_brain,putative_primary,aMe13,"Song et al.,
 adult_drosophila_melanogaster,central_brain,SLPpl1,APDN3,"Reinhard et al., 2023",immuno,4,TRUE,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,0,AstA1,"Hergarden et al., 2012",immuno,4,TRUE,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,AVLP594,"Jiang et al., 2013",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,LB5,CB0060,Landayan et al. 2021,immuno,4,TRUE,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,LB5,CB0060,"Landayan et al., 2021",immuno,4,TRUE,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,LB19,CB0108,"Alia et al., 2025",immuno,4,TRUE,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,CB0153,"Dolan et al., 2017",transgenics,3,TRUE,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,CB0602,"Hergarden et al., 2012",immuno,4,TRUE,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -27,8 +27,8 @@ adult_drosophila_melanogaster,central_brain,putative_primary,DN1pA,"Jin et al., 
 adult_drosophila_melanogaster,central_brain,putative_primary,DN1pA,"Reinhard et al., 2023",immuno,4,TRUE,0,0,0,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DN1pB,"Goda et al., 2016",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DN1pB,"Jin et al., 2021",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,putative_primary,DNc01,Martelli et al. 2017,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
-adult_drosophila_melanogaster,central_brain,putative_primary,DNc02,Martelli et al. 2017,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+adult_drosophila_melanogaster,central_brain,putative_primary,DNc01,"Martelli et al., 2017",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+adult_drosophila_melanogaster,central_brain,putative_primary,DNc02,"Martelli et al., 2017",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DNg22,"Song et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,MX0__prim,DNg26,"Cheong et al., 2023",MCFO,3,TRUE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,MX0__prim,DNg26,Pankratz lab,transgenics,3,TRUE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -37,38 +37,38 @@ adult_drosophila_melanogaster,central_brain,putative_primary,DNg30,"Scheunemann 
 adult_drosophila_melanogaster,central_brain,0,DNg68,"Savas et al., 2026",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DNg80,unknown,immuno,4,TRUE,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,0,DNg80,Zandawala lab,immuno,3,TRUE,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,0,DNp27,Brown et al. 2024,intersection,3,TRUE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+adult_drosophila_melanogaster,central_brain,0,DNp27,"Brown et al., 2024",intersection,3,TRUE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
 adult_drosophila_melanogaster,central_brain,0,DNp27,"Chen et al., 2015",immuno,4,TRUE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,0,DNp27,"Deng et al., 2019",transgenics,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
 adult_drosophila_melanogaster,central_brain,0,DNp27,"Meiselman et al., 2022",immuno,4,TRUE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DNp29,"Chiang et al., 2011",MCFO,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,putative_primary,DNp29,Krashes et al. 2009,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,putative_primary,DNp29,"Krashes et al., 2009",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,0,DNp29,"Endres et al., 2026","immuno, intersection",4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DNp30,"Soderberg et al., 2012",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DNp32,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,0,DNp32,Zandawala Lab,transgenics,3,TRUE,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,0,DNp32,Zandawala lab,transgenics,3,TRUE,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DNp62,"Soderberg et al., 2012",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,SMPpv1,DNpe048,"González Segarra et al., 2023",transgenics,3,TRUE,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,putative_primary,DPM,Waddell et al. 2000,immuno,4,TRUE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,putative_primary,DPM,"Waddell et al., 2000",immuno,4,TRUE,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DSKMP3,"Soderberg et al., 2012",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,DSKMP3,"Wu et al., 2019",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,DM1_CX_d2,EL,"Wolff et a., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0
-adult_drosophila_melanogaster,central_brain,DM1_CX_d2,EPG,Turner-Evans et al. 2020,scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+adult_drosophila_melanogaster,central_brain,DM1_CX_d2,EL,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0
+adult_drosophila_melanogaster,central_brain,DM1_CX_d2,EPG,"Turner-Evans et al., 2020",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
 adult_drosophila_melanogaster,central_brain,DM1_CX_d2,EPG,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
 adult_drosophila_melanogaster,central_brain,DM4_CX_d2,EPGt,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
 adult_drosophila_melanogaster,central_brain,EBa1,ER4m,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,EBa1,ER5,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,EBa1,ER5,"Wolff et al., 2025",RNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DM4__prim,ExR1,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,putative_primary,ExR3,"Wolff et a., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,putative_primary,ExR3,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,LALv1_dorsal,FB1A,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,LALv1_dorsal,FB1B,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DM6__prim,FB1C,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DL1_dorsal,FB1D,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,LALv1_dorsal,FB1F,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DM4_dorsal,FB1G,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
-adult_drosophila_melanogaster,central_brain,CREa1_dorsal,FB2B,"Wolff et a., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,CREa1_dorsal,FB2B_b,"Wolff et a., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,CREa1_dorsal,FB2B,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,CREa1_dorsal,FB2B_b,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,LALv1_dorsal,FB2C,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DL1_dorsal,FB2E,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
 adult_drosophila_melanogaster,central_brain,DL1_dorsal,FB2G,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0
@@ -126,18 +126,18 @@ adult_drosophila_melanogaster,central_brain,DM1_CX_p,hDeltaK,"Wolff et al., 2024
 adult_drosophila_melanogaster,central_brain,DM1_CX_p,hDeltaK,"Wolff et al., 2025",RNA-seq,1,TRUE,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,0,hDeltaK,"Endres et al., 2026","immuno, intersection",4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,ISN,"González Segarra et al., 2023",RNAi,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,putative_primary,ISN,Zandawala Lab,transgenics,3,TRUE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,MBp1,KCab,Aso et al. 2019,scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,MBp1,KCab,Johard et al.,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,MBp1,KCg-d,Aso et al. 2019,scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,putative_primary,ISN,Zandawala lab,transgenics,3,TRUE,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,MBp1,KCab,"Aso et al., 2019",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,MBp1,KCab,"Johard et al., 2008",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,MBp1,KCg-d,"Aso et al., 2019",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,MBp1,KCg-d,"Johard et al., 2008",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,MBp1,KCg-m,Aso et al. 2019,scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,MBp1,KCg-m,"Aso et al., 2019",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,MBp1,KCg-m,"Johard et al., 2008",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,MBp4,KCg-s1,Aso et al. 2019,scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,MBp4,KCg-s1,"Aso et al., 2019",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,MBp4,KCg-s1,"Johard et al., 2008",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,MBp4,KCg-s2,Aso et al. 2019,scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,MBp4,KCg-s2,"Aso et al., 2019",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,MBp4,KCg-s2,"Johard et al., 2008",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,MBp1,KCg-s3,Aso et al. 2019,scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,MBp1,KCg-s3,"Aso et al., 2019",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,MBp1,KCg-s3,"Johard et al., 2008",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,l_NSC_CRZ,"Reinhard et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,l_NSC_DH31,"Reinhard et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -157,35 +157,35 @@ adult_drosophila_melanogaster,central_brain,DILP__prim,m_NSC_DILP,"Mattaliano et
 adult_drosophila_melanogaster,central_brain,DILP__prim,m_NSC_DILP,"Mattaliano et al., 2007",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DILP__prim,m_NSC_DMS,"Reinhard et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,NPFL1-I,"Chiang et al., 2011",MCFO,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,putative_primary,NPFL1-I,Krashes et al. 2009,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,putative_primary,NPFL1-I,"Krashes et al., 2009",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_DA1,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_DA1,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_DA1,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_DA2,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_DA2,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_DA2,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_DA4l,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_DA4l,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_DA4l,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_DL3,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_DL3,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_DL3,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_DL4,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_DL4,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_DL4,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_DM2,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_DM2,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_DM2,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_VA1v,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_VA1v,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_VA1v,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_VA4,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_VA4,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_VA4,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_VA6,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_VA6,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_VA6,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_VA7l,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_VA7l,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_VA7l,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_VC1,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_VC1,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_VC1,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_VC2,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_VC2,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_VC2,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_VM7d,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_VM7d,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_VM7d,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,0,ORN_VM7v,"Carlsson et al., 2010",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,central_brain,0,ORN_VM7v,Yasuyama et al. 1999,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,0,ORN_VM7v,"Yasuyama et al., 1999",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,DM4_dorsal,pC1b,"Kim et al., 2024",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DM4_dorsal,pC1c,"Kim et al., 2024",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DM1_CX_d2,PEG,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
@@ -196,10 +196,10 @@ adult_drosophila_melanogaster,central_brain,DM1_CX_p,PFNd,"Wolff et al., 2024",E
 adult_drosophila_melanogaster,central_brain,DM1_CX_p,PFNm,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DM1_CX_v,PFNp,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,DM1_CX_p,PFNv,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,putative_primary,PPL105,Aso et al. 2019,scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,central_brain,putative_primary,PPL105,"Aso et al., 2019",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,SMPpv2_dorsal,PV7c11,"Reinhard et al., 2021",immuno,4,TRUE,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,SMPpv2_dorsal,PV7c11,"Reinhard et al., 2023",scRNA-seq,1,TRUE,0,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,central_brain,primary,SEZ_NSC_CAPA,McKim et al. 2024,immuno,4,TRUE,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,central_brain,primary,SEZ_NSC_CAPA,"McKim et al., 2024",immuno,4,TRUE,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,primary,SEZ_NSC_CAPA,"Reinhard et al., 2023",immuno,4,TRUE,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,primary,SEZ_NSC_Hugin,"Reinhard et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,central_brain,putative_primary,SLP304b,"Yurgel et al., 2019",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -220,10 +220,10 @@ adult_drosophila_melanogaster,central_brain,DM1_CX_p,vDeltaC,"Wolff et al., 2024
 adult_drosophila_melanogaster,central_brain,DM1_CX_p,vDeltaD,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,DM1_CX_v,vDeltaE,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,central_brain,DM2_CX_v,vDeltaM,"Wolff et al., 2024",EASI-FISH,2,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,midbrain,0,FB5J,Janelia,EASI-FSH,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,midbrain,0,FB5N,Janelia,EASI-FSH,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
-adult_drosophila_melanogaster,midbrain,0,vDeltaC,Janelia,EASI-FSH,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
-adult_drosophila_melanogaster,midbrain,0,vDeltaD,Janelia,EASI-FSH,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,midbrain,0,FB5J,Janelia,EASI-FISH,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,midbrain,0,FB5N,Janelia,EASI-FISH,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+adult_drosophila_melanogaster,midbrain,0,vDeltaC,Janelia,EASI-FISH,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+adult_drosophila_melanogaster,midbrain,0,vDeltaD,Janelia,EASI-FISH,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
 adult_drosophila_melanogaster,optic_lobes,0,C2,"Davis et al., 2020",TAPIN-seq,2,TRUE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,optic_lobes,0,C3,"Kurmangaliyev et al., 2020",scRNA-seq,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,optic_lobes,0,C3,"Ozel et al., 2021",scRNA-seq,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,0
@@ -241,27 +241,27 @@ adult_drosophila_melanogaster,optic_lobes,0,MTe51,"Kurmangaliyev, pers. comm. 20
 adult_drosophila_melanogaster,optic_lobes,0,Pm05,"Deng et al., 2019",transgenics,3,TRUE,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,optic_lobes,0,Pm09,"Davis et al., 2020",immuno,4,TRUE,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,optic_lobes,0,s-LNv_a,"Reinhard et al., 2023",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,optic_lobes,0,s-LNv_b,"Johard et al., 2019",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+adult_drosophila_melanogaster,optic_lobes,0,s-LNv_b,"Johard et al., 2009",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0
 adult_drosophila_melanogaster,optic_lobes,0,s-LNv_b,"Reinhard et al., 2023",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0
 adult_drosophila_melanogaster,optic_lobes,0,Sm15,"Kurmangaliyev, pers. comm. 2026-09-02",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,optic_lobes,0,Sm15,Zandawala Lab,transgenics,3,TRUE,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,optic_lobes,0,Sm15,Zandawala lab,transgenics,3,TRUE,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,optic_lobes,0,Tm9,"Davis et al., 2020",TAPIN-seq,2,TRUE,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,ventral_nerve_cord,0,AN27X004,"Bennett et al., 2026",HCR-FISH,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,27X,AN27X013,Zandawala Lab,transgenics,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,27X,AN27X013,Zandawala lab,transgenics,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,ventral_nerve_cord,TBD,EAXXX079,"Chen et al., 2024",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,ventral_nerve_cord,27X,EN27X010,"Lundquist et al., 1990",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,ventral_nerve_cord,TBD,ENXXX012,"Zandawala et al., 2021",immuno,4,TRUE,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad03,Maggio et al. 2023,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,0,MNad07,Zandawala Lab,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad13,Maggio et al. 2023,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad18,Maggio et al. 2023,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad21,Maggio et al. 2023,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad25,Maggio et al. 2023,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad27,Maggio et al. 2023,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,0,MNad37,Maggio et al. 2023,immuno,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad38,Maggio et al. 2023,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad52,Maggio et al. 2023,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad59,Maggio et al. 2023,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad03,"Maggio et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,0,MNad07,Zandawala lab,immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad13,"Maggio et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad18,"Maggio et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad21,"Maggio et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad25,"Maggio et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad27,"Maggio et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,0,MNad37,"Maggio et al., 2023",immuno,3,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad38,"Maggio et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad52,"Maggio et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,TBD,MNad59,"Maggio et al., 2023",immuno,4,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 adult_drosophila_melanogaster,ventral_nerve_cord,0,MsAHN,"Bennett et al., 2026",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,0,MtAHN,"Benett et al.,",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-adult_drosophila_melanogaster,ventral_nerve_cord,0,SNpp54,Zandawala Lab,transgenics,3,TRUE,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,0,MtAHN,"Bennett et al., 2026",scRNA-seq,1,TRUE,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+adult_drosophila_melanogaster,ventral_nerve_cord,0,SNpp54,Zandawala lab,transgenics,3,TRUE,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

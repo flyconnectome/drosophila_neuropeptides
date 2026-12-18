@@ -407,6 +407,50 @@ if (file.exists(excl_path)) {
   message("gt_sources/exclusions.csv absent -- no exclusions applied.")
 }
 
+############################################################################
+### CITATION STRINGS: one spelling per source                           ###
+############################################################################
+# The source and evidence strings are typed by hand in SeaTable, and the typos reached the DCV paper's
+# Table S3 (dcv audit item E9, ASB 2026-12-18). As with the peptide aliases above, the fix lives here
+# rather than in the annotation layer, so the next curator who types the same slip is corrected too.
+# Applied AFTER the exclusions, because exclusions.csv keys some rows on the raw upstream string
+# (MsAHN's match_source is "Benett et al.,").
+#  * "et al. 2019" / "et al 2019" -> "et al., 2019": the house style, used by every row in
+#    gt_sources/citations.csv.
+#  * "Wolff et a., 2024" -> "Wolff et al., 2024" (EL, ExR3, FB2B, FB2B_b).
+#  * "Benett et al.," (MtAHN, no year) -> "Bennett et al., 2026": the MtAHN/MsAHN paper (Curr Biol,
+#    doi:10.1016/j.cub.2026.06.080), already cited that way on the MsAHN and AN27X004 rows.
+#  * Johard et al.: two papers. 2008 (J Comp Neurol 507:1479, doi:10.1002/cne.21636) is sNPF in the
+#    Kenyon cells, so the year-less KCab row is 2008. 2009 (J Comp Neurol 516:59, doi:10.1002/cne.22099)
+#    is ITP and sNPF in the LNd and s-LNv, so the s-LNv_b row's "2019" is 2009. There is no 2019 paper.
+#  * "Zandawala Lab" -> "Zandawala lab" (the form of the immuno rows and of "Zandawala lab, unpublished").
+#  * evidence "EASI-FSH" -> "EASI-FISH": one assay (see exclusions.csv, FB1B).
+canonical_source <- function(src, cell_type) {
+  s <- gsub("et al\\.? +(\\d{4})", "et al., \\1", src)
+  s <- gsub("\\bet a\\., ", "et al., ", s)
+  s <- gsub("^Benett et al\\.,? *$", "Bennett et al., 2026", s)
+  s <- ifelse(s %in% "Johard et al." & grepl("^KC", cell_type), "Johard et al., 2008", s)
+  s <- gsub("^Johard et al\\., 2019$", "Johard et al., 2009", s)
+  s <- gsub("^Zandawala Lab$", "Zandawala lab", s)
+  s
+}
+src_before <- gt.nt.new$neuropeptide_verified_source
+gt.nt.new$neuropeptide_verified_source <- canonical_source(src_before, gt.nt.new$cell_type)
+gt.nt.new$neuropeptide_verified_evidence <- gsub("EASI-FSH", "EASI-FISH", gt.nt.new$neuropeptide_verified_evidence)
+changed <- src_before != gt.nt.new$neuropeptide_verified_source
+if (any(changed))
+  message("citation strings: ", sum(changed), " row(s) respelled: ",
+          paste(unique(paste0(src_before[changed], " -> ", gt.nt.new$neuropeptide_verified_source[changed])),
+                collapse = "; "))
+left <- unique(gt.nt.new$neuropeptide_verified_source[grepl("et al\\.?$|et al\\.?,? *$", gt.nt.new$neuropeptide_verified_source)])
+if (length(left))
+  warning("citation strings with no year after respelling: ", paste(left, collapse = "; "), call. = FALSE)
+n_dup <- sum(duplicated(gt.nt.new))
+if (n_dup) {
+  warning("citation strings: respelling made ", n_dup, " row(s) exact duplicates; dropped", call. = FALSE)
+  gt.nt.new <- gt.nt.new[!duplicated(gt.nt.new), ]
+}
+
 readr::write_csv(x = gt.nt.new,
                  file = file.path(repo_root, "gt_np_data.csv"))
 
