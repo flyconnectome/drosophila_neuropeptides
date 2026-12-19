@@ -3,6 +3,8 @@ message: "If you use this ground truth, please cite it by the concept DOI below 
 title: "drosophila_neuropeptides: A curated database of neuropeptide expression by Drosophila cell types"
 type: dataset
 license: CC-BY-4.0
+version: 1.2.1
+date-released: 2026-12-18
 doi: 10.5281/zenodo.20818143
 repository-code: "https://github.com/flyconnectome/drosophila_neuropeptides"
 keywords:
