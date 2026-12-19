@@ -39,8 +39,8 @@ identifiers:
     value: 10.5281/zenodo.20818143
     description: "Concept DOI: all versions, resolves to the latest"
   - type: doi
-    value: 10.5281/zenodo.20818144
-    description: "Version DOI of v1.1.0"
+    value: 10.5281/zenodo.25422080
+    description: "Version DOI of v1.2.1"
 references:
   - type: article
     title: "Distributed control circuits across a brain-and-cord connectome"
